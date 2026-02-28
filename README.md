@@ -33,8 +33,9 @@ This is a documentation of my journey building a DevOps infrastructure from **ab
 ---
 
 ## 📬 Hubungi Saya / Contact Me
-- LinkedIn: [Ahmadalzahra31](https://linkedin.com/in/ahmad31)
+- LinkedIn: [Ahmadalzahra](https://linkedin.com/in/ahmad31)
 - GitHub: [@Ahmadalzahra31](https://github.com/Ahmadalzahra31)
+- DM to me : ahmadalzahra31@icloud.com
 
 > *“Menunjukkan proses sama pentingnya dengan menunjukkan hasil.”*  
 > *“Showing the process is as important as showing the result.”*
